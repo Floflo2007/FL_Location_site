@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FL Location</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header avec logo et titre -->
+    <header class="site-header">
+        <img src="images/logo.png" alt="FL Location Logo" class="logo">
+        <h1>FL Location</h1>
+    </header>
+
+    <main class="container">
+
+        <!-- Article 1 : Machine à glaçons – Taille standard -->
+        <div class="article">
+            <h2>Machine à glaçons – Taille standard</h2>
+            <div class="carousel">
+                <img src="images/kube.1.jpg" class="active">
+                <img src="images/kube.2.jpg">
+                <img src="images/kube.3.jpg">
+            </div>
+            <p>Machine compacte et performante, capable de produire des glaçons de différentes tailles pour s’adapter à toutes vos boissons. Simple d’utilisation et facile à installer.</p>
+            <p class="price">Prix : 20€/week-end</p>
+	    <button class="reserve-btn">Réserver</button>
+        </div>
+
+        <!-- Article 2 : Machine à glaçons – Taille standard -->
+        <div class="article">
+            <h2>Machine à glaçons – Taille standard</h2>
+            <div class="carousel">
+                <img src="images/robby.1.jpg" class="active">
+                <img src="images/robby.2.jpg">
+            </div>
+            <p>Machine compacte et performante, capable de produire des glaçons de différentes tailles pour s’adapter à toutes vos boissons. Simple d’utilisation et facile à installer.</p>
+            <p class="price">Prix : 20€/week-end</p>
+	    <button class="reserve-btn">Réserver</button>
+        </div>
+
+        <!-- Article 3 : Percolateur -->
+        <div class="article">
+            <h2>Percolateur à café 10L ou 15L</h2>
+            <div class="carousel">
+                <img src="images/percolateur.1.jpg" class="active">
+                <img src="images/percolateur.2.jpg">
+                <img src="images/percolateur.3.jpg">
+            </div>
+            <p>Percolateur professionnel disponible en version 10L ou 15L, idéal pour servir rapidement de grandes quantités de café lors d’événements, buffets ou séminaires. Facile à utiliser et à nettoyer, il garantit un café chaud et savoureux tout au long de la journée.</p>
+            <p class="price">Prix : 25€/week-end (10L) / 25€/week-end (15L)</p>
+	    <button class="reserve-btn">Réserver</button>
+        </div>
+
+        <!-- Article 4 : Bar à sirop sur roulettes -->
+        <div class="article">
+            <h2>Bar à sirop en bois sur roulettes</h2>
+            <div class="carousel">
+                <img src="images/bar.1.jpg" class="active">
+                <img src="images/bar.2.jpg">
+                <img src="images/bar.3.jpg">
+            </div>
+            <p>Bar élégant en bois massif, équipé de roulettes pour un déplacement facile. Parfait pour servir sirops, boissons fraîches ou cocktails lors d’événements.</p>
+            <p class="price">Prix : 50€/week-end</p>
+	    <button class="reserve-btn">Réserver</button>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+<!-- Lightbox -->
+	<div id="lightbox" class="lightbox" onclick="closeLightbox()">
+    		<img id="lightbox-img" src="">
+	</div>
+<!-- Fenêtre modale réservation -->
+<div id="reserve-modal" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <p>Pour réserver cet article, il vous suffit d'appeler ce numéro. Vous conviendrez d'une date de réservation. Un chèque de caution vous sera alors demandé.</p>
+        <p>Merci de votre compréhension.</p>
+        <p class="phone-number">📞 06 88 74 98 93</p>
+        <p><strong>FL Location</strong></p>
+    </div>
+</div>
+
+</body>
+</html>
